@@ -1,2 +1,8 @@
 organizao_de_como_funciona.png
-.jpg
+*.jpg
+*.JPG
+*.jpeg
+*.png
+imagens/
+__pycache__/
+
