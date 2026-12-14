@@ -1,35 +1,41 @@
-# filtro-de-fotos
+# filtros-de-fotos
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-O programa oferece a possibilidade de aplicar diferentes filtros na imagem  selecionada.
+Aplicação via terminal em Python para baixar e aplicar diferentes filtros visuais em imagens locais ou diretamente da web.
 
 ## Descrição
-O programa permite que sejam aplicado os seguintes filtros:
+O programa oferece um menu interativo para aplicar os seguintes filtros em uma imagem:
 - Escala de Cinza
 - Preto e Branco
 - Cartoon
 - Foto Negativa
 - Contorno
-- Blurred
+- Desfoque (*Blurred*)
 
-Para que a imagem desejada para que tenha os filtros aplicados, deve ser adicionada via endereço absoluto, ou colando um link na web. A escolha para qual opção vai ser escolhida é selecionada no menu.
+Para carregar a imagem desejada, basta informar o caminho absoluto do arquivo no computador ou colar uma URL diretamente da web.
 
 ## Como iniciar
+
 ### Pré-requisitos
-Certifique-se que tenha o python instalado em sua máquina. Caso não possua, instale em https://www.python.org/.
-Agora, caso tenha já o github, clona-o simplesmente com o comando em seu terminal de preferência:
+Certifique-se de ter o [Python](https://www.python.org/) instalado em sua máquina.
+
+### Instalação e execução
+1. Clone o repositório no seu terminal:
+   ```bash
+   git clone https://github.com/flavorlesstree/filtros-de-fotos.git
+(Caso não utilize o Git, clique no botão verde <> Code no topo desta página, selecione Download ZIP e extraia os arquivos).
+
+2. Acesse a pasta do projeto e instale as dependências:
+  ```bash
+  cd filtro-de-fotos
+  pip install -r requirements.txt
 ```
-git clone https://github.com/flavorlesstree/filtros-de-fotos.git
+3. Execute o programa
+```bash
+python main.py
 ```
-Se não, clique no botão verde dessa página escrito <>Code, e em "Download ZIP", ou no equivalente na língua que está seu github.
-Concluído as instalações, rode no terminal:
-```
-pip install -r requirements.txt
-````
-### Tecnologias utilizadas
-O programa utiliza as bibliotecas re, sys, requests, pathlib, mimetypes e Pillow.
-
-
-
-
-
+### Tecnologias Utilizadas:
+- Python 3
+- Pillow (PIL): processamento e aplicação dos filtros nas imagens.
+- Requests: download de imagens a partir de links da web.
+- Módulos nativos: pathlib, mimetypes, re e sys para validação de caminhos, tipos de arquivo e controle de execução.
