@@ -49,7 +49,7 @@ python main.py
 - Requests: download de imagens a partir de links da web.
 - Módulos nativos: pathlib, mimetypes, re e sys para validação de caminhos, tipos de arquivo e controle de execução.
 
-## Contribuidores
+## Desenvolvedores
 
 | [<img src="https://github.com/flavorlesstree.png" width="80" style="border-radius:50%"><br><sub><b>Dusty Lune</b></sub>](https://github.com/flavorlesstree)<br><sub>Aplicação dos filtros.</sub> | [<img src="https://github.com/filletoo.png" width="80" style="border-radius:50%"><br><sub><b>Carlos</b></sub>](https://github.com/filletoo)<br><sub>Download via URL e por caminho local + validações.</sub> | [<img src="https://github.com/Gustavo-nascimento-sousa.png" width="80" style="border-radius:50%"><br><sub><b>Carlos</b></sub>](https://github.com/Gustavo-nascimento-sousa)<br><sub>Menu e suas funções.</sub> | [<img src="https://github.com/guilhermecampelo-source.png" width="80" style="border-radius:50%"><br><sub><b>Guilherme</b></sub>](https://github.com/guilhermecampelo-source)<br><sub>Abrir imagem e suas validações.</sub> |
 | :---: | :---: | :---: | :---: |
